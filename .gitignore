@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+gtfs/
+*.zip
+data/*.json
+public/
+logs/
+*.log
+*.tar.gz
+signature.txt
+.pytest_cache/
+.ruff_cache/
