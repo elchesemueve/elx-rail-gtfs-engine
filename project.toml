@@ -18,3 +18,5 @@ keywords = ["renfe", "elche", "gtfs", "cercanias", "c1", "horarios", "ferrocarri
 Homepage = "https://renfe.elchesemueve.com"
 Portal = "https://elchesemueve.com"
 Repository = "https://github.com/elchesemueve/elx-rail-gtfs-engine"
+[tool.setuptools.packages.find]
+include = ["elx_rail_gtfs_engine*"]
