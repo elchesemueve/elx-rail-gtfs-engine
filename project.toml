@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elx-rail-gtfs-engine"
+version = "1.0.0"
+authors = [
+  { name = "Alberto D." },
+]
+description = "Motor GTFS y utilidades para horarios de Cercanías C-1 y AVE en Elche (elchesemueve.com)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["renfe", "elche", "gtfs", "cercanias", "c1", "horarios", "ferrocarril"]
+
+[project.urls]
+Homepage = "https://renfe.elchesemueve.com"
+Portal = "https://elchesemueve.com"
+Repository = "https://github.com/elchesemueve/elx-rail-gtfs-engine"
