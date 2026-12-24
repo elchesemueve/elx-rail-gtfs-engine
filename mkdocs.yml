@@ -1,0 +1,10 @@
+site_name: elx-rail-gtfs-engine
+site_url: https://renfe.elchesemueve.com
+site_description: Motor GTFS y horarios en tiempo real para Cercanías C-1 y AVE en Elche (elchesemueve.com)
+repo_url: https://github.com/elchesemueve/elx-rail-gtfs-engine
+
+theme:
+  name: readthedocs
+
+nav:
+  - Inicio: index.md
