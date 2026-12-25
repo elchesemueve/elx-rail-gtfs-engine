@@ -8,3 +8,12 @@ Motor y conjunto de utilidades en Python para la extracción, procesamiento y pu
 - **Portal cívico:** [elchesemueve.com](https://elchesemueve.com)
 - **Código fuente (GitHub):** [github.com/elchesemueve/elx-rail-gtfs-engine](https://github.com/elchesemueve/elx-rail-gtfs-engine)
 - **Paquete Python (PyPI):** [pypi.org/project/elx-rail-gtfs-engine/](https://pypi.org/project/elx-rail-gtfs-engine/)
+
+## Ecosistema y enlaces oficiales
+
+* **Plataforma en vivo:** [renfe.elchesemueve.com](https://renfe.elchesemueve.com)
+* **Portal cívico:** [elchesemueve.com](https://elchesemueve.com)
+* **Código fuente (GitHub):** [github.com/elchesemueve/elx-rail-gtfs-engine](https://github.com/elchesemueve/elx-rail-gtfs-engine)
+* **Paquete Python (PyPI):** [pypi.org/project/elx-rail-gtfs-engine](https://pypi.org/project/elx-rail-gtfs-engine/)
+* **Imagen Docker (Docker Hub):** [hub.docker.com/r/elchesemueve/elx-rail-gtfs-engine](https://hub.docker.com/r/elchesemueve/elx-rail-gtfs-engine)
+* **Archivo permanente (Software Heritage):** [archive.softwareheritage.org](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/elchesemueve/elx-rail-gtfs-engine)
