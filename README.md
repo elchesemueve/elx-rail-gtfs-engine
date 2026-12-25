@@ -11,3 +11,12 @@
 - **Autor:** Desarrollado por **Alberto D.** ([elchesemueve.com](https://elchesemueve.com)).
 - **Licencia de código:** Publicado con fines de portfolio técnico y auditoría de ingeniería (*All Rights Reserved* — prohibida su redistribución o explotación comercial sin autorización expresa del autor).
 - **Aviso sobre fuentes de datos:** Proyecto tecnológico independiente de información ciudadana. No afiliado, patrocinado ni respaldado oficialmente por Renfe Operadora ni Adif. Los datos horarios y de tiempo real proceden de feeds públicos Open Data / GTFS / GTFS-RT.
+
+## Ecosistema y distribución oficial
+
+* **Plataforma en vivo:** [renfe.elchesemueve.com](https://renfe.elchesemueve.com)
+* **Portal cívico:** [elchesemueve.com](https://elchesemueve.com)
+* **Paquete Python (PyPI):** [pypi.org/project/elx-rail-gtfs-engine](https://pypi.org/project/elx-rail-gtfs-engine/)
+* **Imagen Docker (Docker Hub):** [hub.docker.com/r/elchesemueve/elx-rail-gtfs-engine](https://hub.docker.com/r/elchesemueve/elx-rail-gtfs-engine)
+* **Documentación (Read the Docs):** [elx-rail-gtfs-engine.readthedocs.io](https://elx-rail-gtfs-engine.readthedocs.io)
+* **Archivo permanente (Software Heritage):** [archive.softwareheritage.org](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/elchesemueve/elx-rail-gtfs-engine)
